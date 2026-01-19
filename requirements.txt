@@ -1,0 +1,26 @@
+# Haiti Daily News Brief - Dependencies
+
+# Anthropic Claude API for translation and summarization
+anthropic>=0.39.0
+
+# HTTP requests
+requests>=2.31.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# RSS feed parsing
+feedparser>=6.0.0
+
+# Article extraction
+newspaper3k>=0.2.8
+
+# Text similarity for deduplication
+scikit-learn>=1.4.0
+
+# Date parsing
+python-dateutil>=2.8.0
+
+# Environment variable management
+python-dotenv>=1.0.0

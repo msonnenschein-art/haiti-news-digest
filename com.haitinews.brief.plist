@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.haitinews.brief</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/mcs/haiti-news-brief/venv/bin/python</string>
+        <string>/Users/mcs/haiti-news-brief/main.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/mcs/haiti-news-brief</string>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <!-- 11:00 AM PST = 19:00 UTC -->
+        <key>Hour</key>
+        <integer>11</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/mcs/haiti-news-brief/launchd_stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/mcs/haiti-news-brief/launchd_stderr.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <!-- API keys will be loaded from .env file -->
+    </dict>
+
+</dict>
+</plist>

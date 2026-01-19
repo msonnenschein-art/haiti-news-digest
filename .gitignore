@@ -1,0 +1,33 @@
+# Environment variables (contains secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+
+# Logs
+*.log
+launchd_stdout.log
+launchd_stderr.log
+
+# Local data files
+sent_history.json
+preview.html
+prefilter_articles.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
